@@ -32,6 +32,8 @@ This is that program: it runs whisper.cpp on the Mac (Metal on Apple silicon), n
 
 ## Install
 
+Step-by-step guide in Ukrainian (Homebrew, Scrawl, this wrapper, agent skill, first recording): [INSTALL-uk.md](INSTALL-uk.md).
+
 ```sh
 git clone https://github.com/TrueNihilisme/whisper-scrawl.git ~/whisper-scrawl
 mkdir -p ~/.local/share/whisper-models
